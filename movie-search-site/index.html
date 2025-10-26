@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSearch - Busca de Filmes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎬 CineSearch</h1>
+            <p class="tagline">Descubra filmes incríveis</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Seção de Busca -->
+            <section class="search-section">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Digite o nome de um filme..." 
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn">Buscar</button>
+                </div>
+                <div id="searchMessage" class="search-message"></div>
+            </section>
+
+            <!-- Seção de Filmes em Destaque -->
+            <section class="featured-section">
+                <h2>Filmes em Destaque</h2>
+                <div id="featuredMovies" class="movies-grid">
+                    <div class="loading">Carregando filmes em destaque...</div>
+                </div>
+            </section>
+
+            <!-- Seção de Resultados de Busca -->
+            <section id="resultsSection" class="results-section" style="display: none;">
+                <h2>Resultados da Busca</h2>
+                <div id="searchResults" class="movies-grid">
+                    <div class="loading">Carregando resultados...</div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CineSearch. Dados fornecidos pela API TasteDive.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
